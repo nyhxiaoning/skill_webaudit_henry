@@ -1,0 +1,41 @@
+{
+  "name": "websiteauditskill_henry",
+  "version": "1.0.0",
+  "description": "Audit website performance using Lighthouse CLI and output JSON",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "skill.json",
+    "README.md"
+  ],
+  "bin": {
+    "website-audit": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "execa": "^9.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.2",
+    "typescript": "^5.6.3"
+  },
+  "keywords": [
+    "lighthouse",
+    "audit",
+    "performance",
+    "skill"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.17"
+  }
+}
